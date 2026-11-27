@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Cakes &amp; Pastries | GPG Grocery Store</title>
+    <meta name="description" content="Shop for delicious celebration cakes and freshly baked pastries at GPG Grocery Store.">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Cakes &amp; Pastries | GPG Grocery Store">
+    <meta property="og:description" content="Shop for delicious celebration cakes and freshly baked pastries at GPG Grocery Store.">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛒</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="expect" href="#main-content" blocking="render">
+</head>
+<body>
+    <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+    <header class="site-header" id="siteHeader">
+        <div class="top-bar">
+            <div class="container top-bar-container">
+                <a href="index.html#contact" class="top-bar-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <span>Gandhinagar Government Polytechnic, Sector 26</span>
+                </a>
+                <div class="top-bar-item hidden-mobile">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <span>Mon–Fri: 8:00 AM – 9:00 PM</span>
+                    <span class="store-status-pill" data-store-status>
+                        <span class="store-status-dot" aria-hidden="true"></span>
+                        <span class="store-status-text">Open Today</span>
+                    </span>
+                </div>
+                <a href="tel:+918460229504" class="top-bar-item hidden-mobile">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <span>+91 8460229504</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="container header-inner" id="headerInner">
+            <a href="index.html" class="logo">
+                <span class="logo-text">GPG Grocery</span>
+            </a>
+
+            <nav class="site-nav" aria-label="Primary">
+                <button
+                    class="menu-button"
+                    type="button"
+                    popovertarget="site-menu"
+                    popovertargetaction="toggle"
+                    aria-controls="site-menu"
+                    aria-expanded="false"
+                >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <span>Menu</span>
+                </button>
+
+                <ul id="site-menu" class="site-menu" popover="auto">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#categories">Categories</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="login.html" class="login-btn">Login</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button type="button" class="cart-btn" command="show-modal" commandfor="cartDialog" aria-label="Shopping cart, 0 items">
+                    <span>Cart</span>
+                    <span class="cart-count-badge" data-cart-count>0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <nav aria-label="Breadcrumbs" class="breadcrumb">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="bakery.html" aria-current="page">Cakes &amp; Pastries</a></li>
+                    </ol>
+                </nav>
+                <h1 id="main-content" tabindex="-1">Cakes &amp; Pastries</h1>
+                <p>Delicious celebration cakes and sweet slice pastries crafted fresh with love.</p>
+            </div>
+        </section>
+
+        <section class="products-section section">
+            <div class="container">
+                <div class="category-grid">
+                    <a href="cakes.html" class="category-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Whole Cakes" width="800" height="600">
+                        </div>
+                        <div class="card-content">
+                            <h2>Cakes</h2>
+                            <p class="card-subtitle">8 celebration &amp; classic 500g cakes</p>
+                            <span class="card-link">Explore <span aria-hidden="true">&rarr;</span></span>
+                        </div>
+                    </a>
+
+                    <a href="pastry.html" class="category-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=800&q=80" alt="Single Slice Pastries" width="800" height="600">
+                        </div>
+                        <div class="card-content">
+                            <h2>Pastry</h2>
+                            <p class="card-subtitle">8 fresh single-slice pastry flavors</p>
+                            <span class="card-link">Explore <span aria-hidden="true">&rarr;</span></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>GPG Grocery Store</h3>
+                <p>Your friendly neighborhood market, serving quality and freshness daily.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <div class="contact-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <span>Gandhinagar Government Polytechnic<br>Sector 26</span>
+                </div>
+                <div class="contact-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    <a href="mailto:gpg@gmail.com">gpg@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <a href="tel:+918460229504">+91 8460229504</a>
+                </div>
+            </div>
+            <div class="footer-hours">
+                <h4>Store Hours</h4>
+                <ul>
+                    <li><span>Mon - Fri:</span> 8:00 AM - 9:00 PM</li>
+                    <li><span>Saturday:</span> 9:00 AM - 8:00 PM</li>
+                    <li><span>Sunday:</span> 9:00 AM - 6:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GPG Grocery Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Native Modal Cart Drawer -->
+    <dialog id="cartDialog" class="cart-dialog" closedby="any" aria-labelledby="cartDialogTitle">
+        <div class="cart-header">
+            <h1 id="cartDialogTitle">Your Cart <span aria-hidden="true">🛒</span></h1>
+            <button type="button" class="close-cart" id="closeCartBtn" command="close" commandfor="cartDialog" aria-label="Close cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItemsContainer">
+            <div class="empty-cart-msg">Your cart is currently empty.</div>
+        </div>
+        <div class="cart-footer">
+            <div id="cartNotice" class="cart-notice" hidden></div>
+            <fieldset class="cart-fulfillment">
+                <legend class="visually-hidden">Fulfillment option</legend>
+                <label>
+                    <input type="radio" name="fulfillment" value="pickup" checked>
+                    <span>Store Pickup</span>
+                </label>
+                <label>
+                    <input type="radio" name="fulfillment" value="delivery">
+                    <span>Local Delivery</span>
+                </label>
+            </fieldset>
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotalAmount">₹0</span>
+            </div>
+            <div class="cart-footer-actions">
+                <button type="button" class="btn btn-secondary btn-clear-cart" id="clearCartBtn">Clear</button>
+                <button type="button" class="btn btn-primary btn-checkout" id="checkoutBtn">Checkout</button>
+            </div>
+        </div>
+    </dialog>
+
+    <div id="toastRegion" class="toast-region" role="region" aria-label="Notifications"></div>
+    <div id="srAnnouncer" class="visually-hidden" aria-live="polite"></div>
+
+    <script defer src="script.js"></script>
+</body>
+</html>
